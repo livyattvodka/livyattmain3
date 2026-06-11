@@ -1,0 +1,6 @@
+Update completed:
+- Replaced the The Club purple selfie image with the new uploaded version.
+- Kept the same filename/reference: assets/society-purple-selfie.jpg, so the website code does not need to change.
+- Preserved existing robots.txt, sitemap.xml, SEO/schema files, and all other website files.
+
+SEO/AI update included: sitemap lastmod refreshed, favicon root fallback added, The Club image alt text updated, and llms.txt expanded for AI-readable brand context.

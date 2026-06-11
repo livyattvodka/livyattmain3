@@ -1,0 +1,7 @@
+1. Download this ZIP.
+2. Unzip it.
+3. Upload all files and folders inside to your GitHub repository.
+4. Commit the changes.
+5. Wait for Vercel to redeploy.
+
+This version keeps the women-version style but makes the messaging gender neutral.

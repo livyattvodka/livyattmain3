@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://livyatt.com/</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+    <image:image><image:loc>https://livyatt.com/assets/hero-full.png</image:loc><image:caption>Livyatt Vodka ultra premium vodka hero image</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://livyatt.com/ourstory.html</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://livyatt.com/assets/ourstory-hero-horizontal.png</image:loc><image:caption>Livyatt Vodka Our Story hero image</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://livyatt.com/society.html</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image><image:loc>https://livyatt.com/assets/society-hero.jpg</image:loc><image:caption>The Club by Livyatt Vodka</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://livyatt.com/privacy-policy.html</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://livyatt.com/terms.html</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+</urlset>
